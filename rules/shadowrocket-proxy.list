@@ -37,3 +37,6 @@ DOMAIN-SUFFIX,shazam.com
 DOMAIN-SUFFIX,podwise.ai
 DOMAIN-SUFFIX,podwise.xyz
 DOMAIN-SUFFIX,anchor.fm
+# OpenCode
+DOMAIN-SUFFIX,opencode.ai
+DOMAIN-SUFFIX,models.dev
