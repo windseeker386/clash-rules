@@ -39,3 +39,6 @@ DOMAIN-SUFFIX,anchor.fm
 # OpenCode
 DOMAIN-SUFFIX,opencode.ai
 DOMAIN-SUFFIX,models.dev
+# MakerWorld Global (avoid auto-redirect to makerworld.com.cn)
+DOMAIN-SUFFIX,makerworld.com
+DOMAIN-SUFFIX,bblmw.com
